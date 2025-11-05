@@ -15,7 +15,7 @@ Boa sorte e bons commits! 🚀
 
 def mostrar_mensagem_inicial():
     """
-    Exibe uma mensagem de boas-vindas ao desafio.ewewwewe
+    Exibe uma mensagem de boas-vindas ao desafio.ewewwewewewewe
     Retorno ewewesperado: string com a mensagem "Bem-vindo ao Desafio de Git!"
     """
     pass
