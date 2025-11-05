@@ -26,7 +26,10 @@ def listar_comandos_git_basicos():
     Exemplo de saída:
     ["git init", "git add", "git commit", "git status", "git push"]
     """
-    pass
+    lista=["git init", "git add", "git commit", "git status", "git push"]
+    print("\nComandos básicos de Git:")
+    for comando in lista:
+        print(comando)
 
 
 def criar_mensagem_commit(funcao_nome):
@@ -60,3 +63,4 @@ def gerar_relatorio_final(funcoes_concluidas):
     pass
 
 mostrar_mensagem_inicial()
+listar_comandos_git_basicos()
