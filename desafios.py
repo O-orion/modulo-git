@@ -13,12 +13,15 @@ Seu objetivo é:
 Boa sorte e bons commits! 🚀
 """
 
+
 def mostrar_mensagem_inicial():
     """
     Exibe uma mensagem de boas-vindas ao desafio.
     Retorno esperado: string com a mensagem "Bem-vindo ao Desafio de Git!"
     """
+    return "Bem-vindo ao Desafio de Git!"
     pass
+
 
 def listar_comandos_git_basicos():
     """
@@ -26,6 +29,7 @@ def listar_comandos_git_basicos():
     Exemplo de saída:
     ["git init", "git add", "git commit", "git status", "git push"]
     """
+    return ["git init", "git add", "git commit", "git status", "git push"]
     pass
 
 
@@ -36,6 +40,7 @@ def criar_mensagem_commit(funcao_nome):
     criar_mensagem_commit("listar_comandos_git_basicos") ->
     "Implementa função listar_comandos_git_basicos"
     """
+    return f"Implementa função {funcao_nome}"
     pass
 
 
@@ -44,6 +49,10 @@ def verificar_tag_valida(tag):
     Verifica se uma tag está no formato 'vX.Y' (ex: v1.0, v2.1).
     Retorna True se o formato for válido, caso contrário False.
     """
+    import re
+
+    padrao = r"^v\d+\.\d+$"
+    return bool(re.match(padrao, tag))
     pass
 
 
@@ -57,4 +66,6 @@ def gerar_relatorio_final(funcoes_concluidas):
     ->
     "Desafio concluído! 2 funções implementadas com sucesso."
     """
+    quantidade = len(funcoes_concluidas)
+    return f"Desafio concluído! {quantidade} funções implementadas com sucesso."
     pass
