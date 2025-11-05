@@ -14,6 +14,7 @@ Boa sorte e bons commits! 🚀
 """
 
 def mostrar_mensagem_inicial():
+    print("Bem-vindo ao Desafio de Git!")
     """
     Exibe uma mensagem de boas-vindas ao desafio.
     Retorno esperado: string com a mensagem "Bem-vindo ao Desafio de Git!"
@@ -21,10 +22,14 @@ def mostrar_mensagem_inicial():
     pass
 
 def listar_comandos_git_basicos():
+    comandos_git = ["git init", "git add", "git commit", "git status", "git push"]
+
+    for comando in comandos_git:
+        print(comando)
+
     """
     Retorna uma lista com os principais comandos básicos do Git.
     Exemplo de saída:
-    ["git init", "git add", "git commit", "git status", "git push"]
     """
     pass
 
@@ -58,3 +63,5 @@ def gerar_relatorio_final(funcoes_concluidas):
     "Desafio concluído! 2 funções implementadas com sucesso."
     """
     pass
+
+listar_comandos_git_basicos()
