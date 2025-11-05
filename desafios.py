@@ -14,6 +14,7 @@ Boa sorte e bons commits! 🚀
 """
 
 def mostrar_mensagem_inicial():
+    print("Bem-vindo ao Desafio de Git!")
     """
     Exibe uma mensagem de boas-vindas ao desafio.
     Retorno esperado: string com a mensagem "Bem-vindo ao Desafio de Git!"
