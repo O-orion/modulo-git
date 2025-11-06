@@ -65,4 +65,15 @@ def gerar_relatorio_final(funcoes_concluidas):
     ->
     "Desafio concluído! 2 funções implementadas com sucesso."
     """
-    pass
+    allFunctions = [
+        "mostrar_mensagem_inicial",
+        "listar_comandos_git_basicos",
+        "criar_mensagem_commit",
+        "verificar_tag_valida",
+    ]
+
+    for function in funcoes_concluidas:
+        if funcoes_concluidas not in allFunctions:
+            return f"Desafio não concluído! {function} não está no escopo"
+        else:
+            return "Desafio concluído! Funções implementadas com sucesso."
