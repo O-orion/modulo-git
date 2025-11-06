@@ -32,15 +32,35 @@ def listar_comandos_git_basicos():
         print(comando)
 
 
-def criar_mensagem_commit(funcao_nome):
+def criar_mensagem_commit():
     """
     Recebe o nome de uma função e retorna uma mensagem de commit padronizada.
     Exemplo:
     criar_mensagem_commit("listar_comandos_git_basicos") ->
     "Implementa função listar_comandos_git_basicos"
     """
-    pass
+    funcoes = [
+        "mostrar_mensagem_inicial",
+        "listar_comandos_git_basicos",
+        "criar_mensagem_commit",
+        "verificar_tag_valida",
+        "gerar_relatorio_final"
+    ]
 
+    tags = [
+        "V1.0.1 - Primeira versão estável",
+        "V1.0.2 - Segunda versão estável",
+        "V1.0.3 - Terceira versão estável",
+        "V1.0.4 - Quarta versão estável",
+        "V1.0.5 - Quinta versão estável"
+    ]
+    
+    mensagens = [f"Função {f}" for f in funcoes]
+    tags_versoes = [f"Tag {t}" for t in tags]
+
+    result = [f"{m} - {t}" for m, t in zip(mensagens, tags_versoes)]
+
+    print("\n".join(result))
 
 def verificar_tag_valida(tag):
     """
@@ -48,7 +68,6 @@ def verificar_tag_valida(tag):
     Retorna True se o formato for válido, caso contrário False.
     """
     pass
-
 
 def gerar_relatorio_final(funcoes_concluidas):
     """
@@ -64,3 +83,4 @@ def gerar_relatorio_final(funcoes_concluidas):
 
 mostrar_mensagem_inicial()
 listar_comandos_git_basicos()
+criar_mensagem_commit()
