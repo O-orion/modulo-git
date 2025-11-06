@@ -31,13 +31,9 @@ def listar_comandos_git_basicos():
 
 
 def criar_mensagem_commit(funcao_nome):
-    """
-    Recebe o nome de uma função e retorna uma mensagem de commit padronizada.
-    Exemplo:
-    criar_mensagem_commit("listar_comandos_git_basicos") ->
-    "Implementa função listar_comandos_git_basicos"
-    """
-    pass
+    if not isinstance(funcao_nome, str) or not funcao_nome.strip():
+        raise ValueError("O nome da função deve ser uma string não vazia.")
+    return f"Implementa função {funcao_nome.strip()}"
 
 
 def verificar_tag_valida(tag):
@@ -59,3 +55,5 @@ def gerar_relatorio_final(funcoes_concluidas):
     "Desafio concluído! 2 funções implementadas com sucesso."
     """
     pass
+
+criar_mensagem_commit("mostrar_mensagem_inicial")
