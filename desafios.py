@@ -12,6 +12,7 @@ Seu objetivo é:
 
 Boa sorte e bons commits! 🚀
 """
+import re
 
 import re
 
