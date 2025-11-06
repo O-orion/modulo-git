@@ -14,6 +14,7 @@ Boa sorte e bons commits! 🚀
 """
 
 def mostrar_mensagem_inicial():
+    print("Bem-vindo ao Desafio de Git!")
     """
     Exibe uma mensagem de boas-vindas ao desafio.
     Retorno esperado: string com a mensagem "Bem-vindo ao Desafio de Git!"
@@ -40,6 +41,10 @@ def criar_mensagem_commit(funcao_nome):
 
 
 def verificar_tag_valida(tag):
+    if not tag.startswith("v"):
+        return False
+    else:
+        return True
     """
     Verifica se uma tag está no formato 'vX.Y' (ex: v1.0, v2.1).
     Retorna True se o formato for válido, caso contrário False.
@@ -58,3 +63,6 @@ def gerar_relatorio_final(funcoes_concluidas):
     "Desafio concluído! 2 funções implementadas com sucesso."
     """
     pass
+
+
+verificar_tag_valida("v1.0")
