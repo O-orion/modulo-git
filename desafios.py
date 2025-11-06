@@ -47,7 +47,12 @@ def verificar_tag_valida(tag):
     Verifica se uma tag está no formato 'vX.Y' (ex: v1.0, v2.1).
     Retorna True se o formato for válido, caso contrário False.
     """
-    pass
+    if tag.isdigit():
+        return False
+    elif tag.split(".")[0].strip()[0] != "v":
+        return False
+    else:
+        return True
 
 
 def gerar_relatorio_final(funcoes_concluidas):
