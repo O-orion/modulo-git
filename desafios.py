@@ -1,43 +1,25 @@
-"""
-Desafio Módulo Git
-
-Neste arquivo você encontrará funções **incompletas** que representam
-tarefas relacionadas ao aprendizado de Git e GitHub.
-
-Seu objetivo é:
-- Criar uma issue para cada função.
-- Implementar a função em uma branch específica.
-- Fazer commit, criar tag e abrir Pull Request.
-- Repetir o processo até concluir todas as funções.
-
-Boa sorte e bons commits! 🚀
-"""
 
 def mostrar_mensagem_inicial():
-    """
-    Exibe uma mensagem de boas-vindas ao desafio.
-    Retorno esperado: string com a mensagem "Bem-vindo ao Desafio de Git!"
-    """
-    pass
+    
+    return "Bem-vindo ao Desafio de Git! :D"
+
+print(f"{mostrar_mensagem_inicial()}")
 
 def listar_comandos_git_basicos():
-    """
-    Retorna uma lista com os principais comandos básicos do Git.
-    Exemplo de saída:
-    ["git init", "git add", "git commit", "git status", "git push"]
-    """
-    pass
+    
+    return "git init", "git add", "git commit", "git status", "git push", "git pull", "git clone", "git branch", "git checkout", "git merge", "git log", "git remote"
+    
+print(f"{listar_comandos_git_basicos()}")
 
+print('---'*10)
 
 def criar_mensagem_commit(funcao_nome):
-    """
-    Recebe o nome de uma função e retorna uma mensagem de commit padronizada.
-    Exemplo:
-    criar_mensagem_commit("listar_comandos_git_basicos") ->
-    "Implementa função listar_comandos_git_basicos"
-    """
-    pass
+   funcao_nome = {listar_comandos_git_basicos()}
 
+   return f"Implementa a função e mostra a lista de comandos do git {funcao_nome}"
+print(f"{criar_mensagem_commit({listar_comandos_git_basicos()})}")
+
+print('---'*10)
 
 def verificar_tag_valida(tag):
     """
@@ -46,6 +28,7 @@ def verificar_tag_valida(tag):
     """
     pass
 
+print('---'*10)
 
 def gerar_relatorio_final(funcoes_concluidas):
     """
