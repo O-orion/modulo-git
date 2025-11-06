@@ -18,7 +18,7 @@ def mostrar_mensagem_inicial():
     Exibe uma mensagem de boas-vindas ao desafio.
     Retorno esperado: string com a mensagem "Bem-vindo ao Desafio de Git!"
     """
-    pass
+    return "Bem-vindo ao Desafio de Git!"
 
 def listar_comandos_git_basicos():
     """
@@ -26,25 +26,34 @@ def listar_comandos_git_basicos():
     Exemplo de saída:
     ["git init", "git add", "git commit", "git status", "git push"]
     """
-    pass
+    return [
+        "git init",
+        "git add",
+        "git commit",
+        "git status",
+        "git push",
+    ]
 
 
 def criar_mensagem_commit(funcao_nome):
     """
-    Recebe o nome de uma função e retorna uma mensagem de commit padronizada.
-    Exemplo:
-    criar_mensagem_commit("listar_comandos_git_basicos") ->
-    "Implementa função listar_comandos_git_basicos"
+    git
     """
-    pass
+    return f"Implementa função {funcao_nome}"
 
 
 def verificar_tag_valida(tag):
     """
     Verifica se uma tag está no formato 'vX.Y' (ex: v1.0, v2.1).
     Retorna True se o formato for válido, caso contrário False.
+
+    Alteração para subir na branch -
     """
-    pass
+    import re
+
+    # Formato esperado: vX.Y onde X e Y são inteiros (ex: v1.0, v12.3)
+    pattern = r"^v\d+\.\d+$"
+    return bool(re.match(pattern, tag))
 
 
 def gerar_relatorio_final(funcoes_concluidas):
@@ -55,6 +64,9 @@ def gerar_relatorio_final(funcoes_concluidas):
     Exemplo:
     gerar_relatorio_final(["mostrar_mensagem_inicial", "listar_comandos_git_basicos"])
     ->
-    "Desafio concluído! 2 funções implementadas com sucesso."
+    "Desafio concluído! 2 funções implementadas com sucesso..."
     """
-    pass
+    quantidade = len(funcoes_concluidas)
+    if quantidade == 1:
+        return f"Desafio concluído! 1 função implementada com sucesso."
+    return f"Desafio concluído! {quantidade} funções implementadas com sucesso."
