@@ -14,11 +14,10 @@ Boa sorte e bons commits! 🚀
 """
 
 def mostrar_mensagem_inicial():
-    """
-    Exibe uma mensagem de boas-vindas ao desafio.
-    Retorno esperado: string com a mensagem "Bem-vindo ao Desafio de Git!"
-    """
-    pass
+    
+    mensagem = "Bem-vindo ao Desafio de Git!"
+    print(mensagem)
+    return mensagem
 
 def listar_comandos_git_basicos():
     """
@@ -30,13 +29,9 @@ def listar_comandos_git_basicos():
 
 
 def criar_mensagem_commit(funcao_nome):
-    """
-    Recebe o nome de uma função e retorna uma mensagem de commit padronizada.
-    Exemplo:
-    criar_mensagem_commit("listar_comandos_git_basicos") ->
-    "Implementa função listar_comandos_git_basicos"
-    """
-    pass
+    
+    mensagem = f"Implementa função {funcao_nome}"
+    return mensagem
 
 
 def verificar_tag_valida(tag):
