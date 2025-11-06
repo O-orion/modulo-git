@@ -14,6 +14,8 @@ Boa sorte e bons commits! 🚀
 """
 import re
 
+import re
+
 def mostrar_mensagem_inicial():
     print ("=== Bem-vindo ao Desafio de Git! ===")
 
@@ -29,5 +31,4 @@ def verificar_tag_valida(tag):
 
 def gerar_relatorio_final(funcoes_concluidas):
     total = len(funcoes_concluidas)
-    return f"Desafio concluído! {total} funções implementadas no projeto."
-
+    return f"Parabéns, desafio concluído! {total} funções implementadas no projeto."
