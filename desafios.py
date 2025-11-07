@@ -13,12 +13,28 @@ Seu objetivo é:
 Boa sorte e bons commits! 🚀
 """
 
+msgBoasVindas = "Bem-vindo ao Desavio do Git!"
+comandosBasicos = [
+    "git init",
+    "git status",
+    "git add",
+    "git commit",
+    "git log",
+    "git clone",
+    "git reset",
+    "git push",
+    "git pull",
+    "git merge",
+]
+
+
 def mostrar_mensagem_inicial():
     """
     Exibe uma mensagem de boas-vindas ao desafio.
     Retorno esperado: string com a mensagem "Bem-vindo ao Desafio de Git!"
     """
-    pass
+    print(msgBoasVindas)
+
 
 def listar_comandos_git_basicos():
     """
@@ -26,7 +42,7 @@ def listar_comandos_git_basicos():
     Exemplo de saída:
     ["git init", "git add", "git commit", "git status", "git push"]
     """
-    pass
+    print(comandosBasicos)
 
 
 def criar_mensagem_commit(funcao_nome):
@@ -36,7 +52,16 @@ def criar_mensagem_commit(funcao_nome):
     criar_mensagem_commit("listar_comandos_git_basicos") ->
     "Implementa função listar_comandos_git_basicos"
     """
-    pass
+    if funcao_nome == "mostrar_mensagem_inicial":
+        return "feature1_5 implementada - Mensagem Boas Vindas"
+    elif funcao_nome == "listar_comandos_git_basicos":
+        return "feature2_5 implementada - Lista de Comandos Git"
+    elif funcao_nome == "criar_mensagem_commit":
+        return "feature3_5 implementada - Criar Mensagem Commit"
+    elif funcao_nome == "verificar_tag_valida":
+        return "feature4_5 implementada - Validar formato TAG"
+    elif funcao_nome == "gerar_relatorio_final":
+        return "feature5_5 implementada - relatorio final"
 
 
 def verificar_tag_valida(tag):
@@ -58,3 +83,7 @@ def gerar_relatorio_final(funcoes_concluidas):
     "Desafio concluído! 2 funções implementadas com sucesso."
     """
     pass
+
+
+if __name__ == "__main__":
+    print(criar_mensagem_commit("listar_comandos_git_basicos"))
