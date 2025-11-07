@@ -12,6 +12,7 @@ Seu objetivo é:
 
 Boa sorte e bons commits! 🚀
 """
+import re
 
 def mostrar_mensagem_inicial():
     """
@@ -44,7 +45,8 @@ def verificar_tag_valida(tag):
     Verifica se uma tag está no formato 'vX.Y' (ex: v1.0, v2.1).
     Retorna True se o formato for válido, caso contrário False.
     """
-    pass
+    tagPadrao = r"^v\d+\.\d+$"
+    return bool(re.match(tagPadrao, tag))
 
 
 def gerar_relatorio_final(funcoes_concluidas):
