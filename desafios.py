@@ -66,4 +66,9 @@ def gerar_relatorio_final(funcoes_concluidas):
     ->
     "Desafio concluído! 2 funções implementadas com sucesso."
     """
-    pass
+    tam = len(funcoes_concluidas)
+    if tam > 1:
+        print(f"Desafio concluido! {tam} funcoes implementadas com sucesso")
+    else:
+        print(f"Desafio concluido! {tam} funcao implementada com sucesso")
+    
