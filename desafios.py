@@ -19,7 +19,6 @@ def mostrar_mensagem_inicial():
     Retorno esperado: string com a mensagem "Bem-vindo ao Desafio de Git!"
     """
     print("Bem-vindo ao Desafio de Git!")
-    pass
 
 def listar_comandos_git_basicos():
     """
@@ -29,8 +28,7 @@ def listar_comandos_git_basicos():
     """
     listaComandos = ["git init", "git add", "git commit", "git status", "git push"]
     print(listaComandos)
-    
-    pass
+
 
 
 def criar_mensagem_commit(funcao_nome):
@@ -42,7 +40,6 @@ def criar_mensagem_commit(funcao_nome):
     """
     print(f"Implementa função {funcao_nome}")
 
-    pass
 
 
 def verificar_tag_valida(tag):
@@ -50,7 +47,13 @@ def verificar_tag_valida(tag):
     Verifica se uma tag está no formato 'vX.Y' (ex: v1.0, v2.1).
     Retorna True se o formato for válido, caso contrário False.
     """
-    pass
+    if len(tag) != 4:
+        return False
+    else:
+        if(tag[0] == 'v' and tag[1].isdigit() and tag[2] == '.' and tag[3].isdigit):
+            return True
+        else:
+            return False    
 
 
 def gerar_relatorio_final(funcoes_concluidas):
