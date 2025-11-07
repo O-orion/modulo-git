@@ -18,15 +18,22 @@ def mostrar_mensagem_inicial():
     Exibe uma mensagem de boas-vindas ao desafio.
     Retorno esperado: string com a mensagem "Bem-vindo ao Desafio de Git!"
     """
-    pass
+    print("Bem-vindo ao Desafio de Git!")
 
 def listar_comandos_git_basicos():
     """
     Retorna uma lista com os principais comandos básicos do Git.
     Exemplo de saída:
-    ["git init", "git add", "git commit", "git status", "git push"]
     """
-    pass
+    lista_comandos = [
+        "git init", 
+        "git add",
+        "git commit", 
+        "git status", 
+        "git push"
+    ]
+
+    print(lista_comandos)
 
 
 def criar_mensagem_commit(funcao_nome):
@@ -36,7 +43,7 @@ def criar_mensagem_commit(funcao_nome):
     criar_mensagem_commit("listar_comandos_git_basicos") ->
     "Implementa função listar_comandos_git_basicos"
     """
-    pass
+    print(f"Implementa a função: {funcao_nome}")
 
 
 def verificar_tag_valida(tag):
@@ -44,7 +51,16 @@ def verificar_tag_valida(tag):
     Verifica se uma tag está no formato 'vX.Y' (ex: v1.0, v2.1).
     Retorna True se o formato for válido, caso contrário False.
     """
-    pass
+    
+    if tag[0] == "v":
+        if tag[1] in ["1","2","3","4","5","6","7","8","9"]:
+            if tag[2] == ".":
+                if tag[3] in ["0","1","2","3","4","5","6","7","8","9"]:
+                    print("True")
+                    return True
+    else:
+        print("False")
+        return False
 
 
 def gerar_relatorio_final(funcoes_concluidas):
@@ -57,4 +73,10 @@ def gerar_relatorio_final(funcoes_concluidas):
     ->
     "Desafio concluído! 2 funções implementadas com sucesso."
     """
-    pass
+    print(f"Desafio concluido! {len(funcoes_concluidas)} funçoes implementadas com sucesso.")
+
+mostrar_mensagem_inicial()
+listar_comandos_git_basicos()
+criar_mensagem_commit("mostrar_mensagem_inicial")
+verificar_tag_valida("b1.0")
+gerar_relatorio_final(["mostrar_mensagem_inicial","listar_comandos_git_basicos","criar_mensagem_commit","verificar_tag_valida"])
