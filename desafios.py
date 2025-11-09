@@ -100,4 +100,12 @@ def gerar_relatorio_final(funcoes_concluidas):
     ->
     "Desafio concluído! 2 funções implementadas com sucesso."
     """
-    pass
+    total = len(funcoes_concluidas)
+    mensagem = f"Desafio concluído! {total} função{'s' if total != 1 else ''} implementada{'s' if total != 1 else ''} com sucesso."
+    print(mensagem)
+    return mensagem
+
+
+# Exemplo de execução
+gerar_relatorio_final(["mostrar_mensagem_inicial", "listar_comandos_git_basicos"])
+pass
