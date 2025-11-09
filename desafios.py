@@ -27,12 +27,28 @@ pass
 
 def listar_comandos_git_basicos():
     """
-    Retorna uma lista com os principais comandos básicos do Git.
-    Exemplo de saída:
-    ["git init", "git add", "git commit", "git status", "git push"]
+    Retorna uma lista com os principais comandos básicos do Git e seus significados.
     """
-    pass
+    comandos = [
+        "git init — inicia um novo repositório Git",
+        "git add — adiciona arquivos à área de stage",
+        "git commit — salva as alterações com uma mensagem",
+        "git status — mostra o estado atual do repositório",
+        "git push — envia commits para o repositório remoto",
+        "git pull — atualiza o repositório local com mudanças remotas",
+        "git branch — lista ou cria novas branches",
+        "git checkout — muda de branch ou restaura arquivos",
+        "git merge — une alterações de branches diferentes",
+        "git clone — copia um repositório remoto para o local"
+    ]
+    
+    print("\nComandos Git básicos:")
+    for comando in comandos:
+        print(f"- {comando}")
+    return comandos
 
+listar_comandos_git_basicos()
+pass
 
 def criar_mensagem_commit(funcao_nome):
     """
