@@ -12,6 +12,7 @@ Seu objetivo é:
 
 Boa sorte e bons commits! 🚀
 """
+import re
 
 def mostrar_mensagem_inicial():
     """
@@ -67,15 +68,27 @@ criar_mensagem_commit("mostrar_mensagem_inicial")
 
 pass
 
-
-
 def verificar_tag_valida(tag):
     """
     Verifica se uma tag está no formato 'vX.Y' (ex: v1.0, v2.1).
     Retorna True se o formato for válido, caso contrário False.
     """
-    pass
+    padrao = r"^v\d+\.\d+$"  # começa com 'v', seguido de números, ponto e números (ex: v1.0)
+    if re.match(padrao, tag):
+        print(f"A tag '{tag}' é válida ✅")
+        return True
+    else:
+        print(f"A tag '{tag}' é inválida ❌")
+        return False
 
+
+# Exemplos de teste
+verificar_tag_valida("v1.0")   # ✅
+verificar_tag_valida("v2.5")   # ✅
+verificar_tag_valida("1.0")    # ❌ (sem o 'v')
+verificar_tag_valida("v1")     # ❌ (sem o '.Y')
+verificar_tag_valida("v1.0.0") # ❌ (formato diferente)
+pass
 
 def gerar_relatorio_final(funcoes_concluidas):
     """
