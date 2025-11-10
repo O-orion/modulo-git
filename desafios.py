@@ -16,9 +16,9 @@ Boa sorte e bons commits! 🚀
 def mostrar_mensagem_inicial():
     """
     Exibe uma mensagem de boas-vindas ao desafio.
-    Retorno esperado: string com a mensagem "Bem-vindo ao Desafio de Git!"
     """
-    pass
+    print("Bem-vindo ao Desafio de Git!")
+    return True
 
 def listar_comandos_git_basicos():
     """
@@ -26,26 +26,63 @@ def listar_comandos_git_basicos():
     Exemplo de saída:
     ["git init", "git add", "git commit", "git status", "git push"]
     """
-    pass
+    lista=["git init", "git add", "git commit", "git status", "git push"]
+    print("\nComandos básicos de Git:")
+    for comando in lista:
+        print(comando)
 
 
-def criar_mensagem_commit(funcao_nome):
+def criar_mensagem_commit():
     """
     Recebe o nome de uma função e retorna uma mensagem de commit padronizada.
     Exemplo:
     criar_mensagem_commit("listar_comandos_git_basicos") ->
     "Implementa função listar_comandos_git_basicos"
     """
-    pass
+    funcoes = [
+        "mostrar_mensagem_inicial",
+        "listar_comandos_git_basicos",
+        "criar_mensagem_commit",
+        "verificar_tag_valida",
+        "gerar_relatorio_final"
+    ]
 
+    tags = [
+        "V1.0 - Primeira versão estável",
+        "V2.0 - Segunda versão estável",
+        "V3.0 - Terceira versão estável",
+        "V4.0 - Quarta versão estável",
+        "V5.0 - Quinta versão estável"
+    ]
+    
+    mensagens = [f"Função {f}" for f in funcoes]
+    tags_versoes = [f"Tag {t}" for t in tags]
+
+    result = [f"{m} - {t}" for m, t in zip(mensagens, tags_versoes)]
+
+    print("\n".join(result))
 
 def verificar_tag_valida(tag):
     """
     Verifica se uma tag está no formato 'vX.Y' (ex: v1.0, v2.1).
     Retorna True se o formato for válido, caso contrário False.
     """
-    pass
+    if not tag.startswith('v'):
+        print("Tag inválida")
+        return
 
+    partes = tag[1:].split('.')
+
+    if len(partes) not in (2, 3):
+        print("Tag inválida")
+        return
+
+    for parte in partes:
+        if not parte.isdigit():
+            print("Tag inválida")
+            return
+
+    print("Tag válida")
 
 def gerar_relatorio_final(funcoes_concluidas):
     """
@@ -57,4 +94,21 @@ def gerar_relatorio_final(funcoes_concluidas):
     ->
     "Desafio concluído! 2 funções implementadas com sucesso."
     """
-    pass
+    quantidade = len(funcoes_concluidas)
+
+    lista_funcoes = ", ".join(funcoes_concluidas)
+
+    mensagem = f"Desafio concluído! {quantidade} funções implementadas com sucesso: {lista_funcoes}."
+    return mensagem
+
+mostrar_mensagem_inicial()
+listar_comandos_git_basicos()
+criar_mensagem_commit()
+verificar_tag_valida("v1.0")
+verificar_tag_valida("va.0")
+verificar_tag_valida("v3.0")
+verificar_tag_valida("v4.0")
+verificar_tag_valida("v5.0")
+
+resultado = gerar_relatorio_final(["mostrar_mensagem_inicial", "listar_comandos_git_basicos", "criar_mensagem_commit", "verificar_tag_valida"])
+print (resultado)
