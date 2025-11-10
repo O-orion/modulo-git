@@ -94,7 +94,12 @@ def gerar_relatorio_final(funcoes_concluidas):
     ->
     "Desafio concluído! 2 funções implementadas com sucesso."
     """
-    pass
+    quantidade = len(funcoes_concluidas)
+
+    lista_funcoes = ", ".join(funcoes_concluidas)
+
+    mensagem = f"Desafio concluído! {quantidade} funções implementadas com sucesso: {lista_funcoes}."
+    return mensagem
 
 mostrar_mensagem_inicial()
 listar_comandos_git_basicos()
@@ -104,3 +109,6 @@ verificar_tag_valida("va.0")
 verificar_tag_valida("v3.0")
 verificar_tag_valida("v4.0")
 verificar_tag_valida("v5.0")
+
+resultado = gerar_relatorio_final(["mostrar_mensagem_inicial", "listar_comandos_git_basicos", "criar_mensagem_commit", "verificar_tag_valida"])
+print (resultado)
