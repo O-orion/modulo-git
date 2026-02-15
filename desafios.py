@@ -13,20 +13,23 @@ Seu objetivo é:
 Boa sorte e bons commits! 🚀
 """
 
+import re
+
+
 def mostrar_mensagem_inicial():
+    print("Bem-vindo ao Desafio de Git!")
+
+    
     """
     Exibe uma mensagem de boas-vindas ao desafio.
     Retorno esperado: string com a mensagem "Bem-vindo ao Desafio de Git!"
     """
-    pass
+    
 
 def listar_comandos_git_basicos():
-    """
-    Retorna uma lista com os principais comandos básicos do Git.
-    Exemplo de saída:
-    ["git init", "git add", "git commit", "git status", "git push"]
-    """
-    pass
+    print("Listando comandos básicos do Git...")
+    return ["git init", "git add", "git commit", "git status", "git push"]
+       
 
 
 def criar_mensagem_commit(funcao_nome):
@@ -36,18 +39,25 @@ def criar_mensagem_commit(funcao_nome):
     criar_mensagem_commit("listar_comandos_git_basicos") ->
     "Implementa função listar_comandos_git_basicos"
     """
-    pass
+    return f"Implementa função {funcao_nome}"
 
 
 def verificar_tag_valida(tag):
+     
+
     """
     Verifica se uma tag está no formato 'vX.Y' (ex: v1.0, v2.1).
     Retorna True se o formato for válido, caso contrário False.
     """
-    pass
+    padrao = r"^v\d+\.\d+$"
+    return re.match(padrao, tag) is not None
 
 
 def gerar_relatorio_final(funcoes_concluidas):
+    print("Gerando relatório final...")
+    print(f"Funções implementadas: {', '.join(funcoes_concluidas)}")
+    return f"Desafio concluído! {len(funcoes_concluidas)} funções implementadas com sucesso."
+
     """
     Recebe uma lista com os nomes das funções implementadas
     e retorna uma mensagem final do desafio.
@@ -58,3 +68,13 @@ def gerar_relatorio_final(funcoes_concluidas):
     "Desafio concluído! 2 funções implementadas com sucesso."
     """
     pass
+
+
+mostrar_mensagem_inicial()
+listar_comandos_git_basicos()
+print(listar_comandos_git_basicos())
+print(criar_mensagem_commit("listar_comandos_git_basicos"))
+print(verificar_tag_valida("v1.0"))
+print(verificar_tag_valida("1.0"))
+print(gerar_relatorio_final(["mostrar_mensagem_inicial", "listar_comandos_git_basicos"]))
+
